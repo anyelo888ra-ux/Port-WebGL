@@ -16,8 +16,8 @@
     "platform": "GameCube",
     "category": "Adventure",
     "status": "development",
-    "emulator": "Pendiente: núcleo compatible con GameCube",
-    "description": "Ficha de proyecto. Todavía no hay un emulador de GameCube integrado.",
+    "emulator": "WASM-Dolphin (experimental; integration pending)",
+    "description": "GameCube browser emulation candidate selected: WASM-Dolphin. The browser build must be packaged and Luigi's Mansion compatibility verified before enabling play.",
     "image": "/assets/games/Luigi's_Mansion.webp",
     "url": "/games/luigis-mansion/"
   },
@@ -27,8 +27,8 @@
     "platform": "Nintendo 3DS",
     "category": "Adventure",
     "status": "development",
-    "emulator": "Pendiente: emulador compatible con Nintendo 3DS",
-    "description": "Ficha de proyecto. La emulación 3DS en navegador requiere pruebas de compatibilidad y rendimiento.",
+    "emulator": "EmulatorJS + Azahar (3DS)",
+    "description": "EmulatorJS configured with the Azahar 3DS core; browser isolation and game compatibility still need testing.",
     "image": "/assets/games/Luigi's_Mansion_2.webp",
     "url": "/games/luigis-mansion-2/"
   }
