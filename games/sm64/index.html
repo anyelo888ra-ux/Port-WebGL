@@ -1,1 +1,30 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Super Mario 64 — Port-WebGL</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/favicon.svg"><link rel="stylesheet" href="/css/style.css"></head><body><header class="topbar"><a class="brand" href="/">PORT-WEBGL</a><nav><a href="/">Biblioteca</a><a href="/docs/">Docs</a></nav></header><main class="detail"><p class="eyebrow">NINTENDO 64 · PLATFORMER</p><div class="detail-panel"><span class="status">● Disponible mediante proyecto externo</span><h1>Super Mario 64</h1><p class="muted">Emulador/proyecto: N64Wasm integrado en NEXUS-SM64. Port-WebGL enlaza la experiencia existente sin copiar sus archivos.</p><a class="button primary" href="https://anyelo888ra-ux.github.io/NEXUS-SM64/iframe-mode/" target="_blank" rel="noopener">Abrir emulador ↗</a><p class="muted">La experiencia externa gestiona la selección del archivo de juego cuando corresponda.</p></div></main></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><meta name="description" content="Juega Super Mario 64 desde Port-WebGL usando el emulador web NEXUS-SM64.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/css/style.css">
+<title>Super Mario 64 — Port-WebGL</title>
+<style>
+.game-shell{max-width:1180px;margin:30px auto 70px;padding:0 22px}.game-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:18px}.game-heading h1{font-size:clamp(32px,5vw,54px);margin:4px 0}.game-stage{background:#03060c;border:1px solid #30435f;border-radius:18px;overflow:hidden;box-shadow:0 22px 80px #0008}.stage-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 15px;background:#111a2b;border-bottom:1px solid #25344c}.stage-actions{display:flex;gap:8px;flex-wrap:wrap}.stage-button{border:1px solid #34566c;background:#1a3347;color:#d8faff;border-radius:9px;padding:9px 12px;font:600 12px system-ui;cursor:pointer}.stage-button.primary{background:linear-gradient(100deg,#55e4ee,#a99bff);color:#07101d;border:0}.frame-wrap{position:relative;width:100%;aspect-ratio:16/9;min-height:300px;background:#000}.frame-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}.game-info{display:grid;grid-template-columns:1.3fr .7fr;gap:16px;margin-top:18px}.info-panel{background:#111a2b;border:1px solid #25344c;border-radius:15px;padding:18px}.info-panel h2{font-size:18px;margin:0 0 8px}.info-panel p,.info-panel li{color:#aabbd1;font-size:13px}.info-panel ul{padding-left:18px}.back-link{color:#9beef4}@media(max-width:700px){.game-heading,.stage-top{align-items:flex-start;flex-direction:column}.frame-wrap{aspect-ratio:4/3;min-height:260px}.game-info{grid-template-columns:1fr}.game-shell{padding:0 12px}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><img class="brand-logo" src="/assets/logo/port-webgl-mark.svg" alt="Port-WebGL"></a><nav><a href="/">Biblioteca</a><a href="/docs/">Documentación</a></nav></header>
+<main class="game-shell">
+<div class="game-heading"><div><p class="eyebrow">NINTENDO 64 · PLATFORMER · N64WASM</p><h1>Super Mario 64</h1><p class="muted">Emulador web: NEXUS-SM64 · N64Wasm</p></div><a class="back-link" href="/">← Volver al catálogo</a></div>
+<section class="game-stage" aria-label="Emulador de Super Mario 64">
+<div class="stage-top"><strong>PORT-WEBGL <span class="muted">/ PLAYER</span></strong><div class="stage-actions"><button class="stage-button" id="reload">Recargar emulador</button><button class="stage-button primary" id="fullscreen">⛶ Pantalla completa</button></div></div>
+<div class="frame-wrap" id="frame-wrap"><iframe id="game-frame" src="https://anyelo888ra-ux.github.io/NEXUS-SM64/iframe-mode/" title="Emulador web Super Mario 64 — NEXUS-SM64" allow="fullscreen; gamepad; autoplay" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</section>
+<section class="game-info">
+<article class="info-panel"><h2>Acerca del juego</h2><p>Esta ficha utiliza el emulador web que ya existe en NEXUS-SM64. Port-WebGL lo presenta integrado en su propia página, sin duplicar ni alojar el emulador.</p><p>La experiencia de NEXUS-SM64 se encarga de la selección del archivo local y de sus controles. Para jugar, utiliza una copia del juego que tengas derecho a usar.</p></article>
+<aside class="info-panel"><h2>Información técnica</h2><ul><li>Plataforma: Nintendo 64</li><li>Emulador: N64Wasm</li><li>Integración: iframe externo</li><li>Controles: gestionados por NEXUS-SM64</li><li>ROM: seleccionada localmente por el usuario</li></ul></aside>
+</section>
+</main>
+<script>
+const frame=document.getElementById("game-frame"),wrap=document.getElementById("frame-wrap");
+document.getElementById("reload").addEventListener("click",()=>{frame.src=frame.src});
+document.getElementById("fullscreen").addEventListener("click",async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await wrap.requestFullscreen()}catch(e){console.warn("Fullscreen no disponible",e)}});
+</script>
+</body></html>
