@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Luigi's Mansion 2 Player — Port-WebGL</title>
+<style>html,body,#game{margin:0;width:100%;height:100%;background:#050812;color:#fff;font-family:system-ui,sans-serif}#boot{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:#b9c8dd;background:#050812}#boot[hidden]{display:none}</style>
+</head><body><div id="game"></div><div id="boot">Preparando el núcleo Azahar de EmulatorJS…</div>
+<script>
+(()=>{
+ const params=new URLSearchParams(location.search),rom=params.get("rom"),boot=document.getElementById("boot");
+ if(!rom){boot.textContent="No se recibió un archivo de juego. Vuelve a Port-WebGL y selecciona tu archivo local.";return}
+ if(!crossOriginIsolated||typeof SharedArrayBuffer==="undefined"){boot.textContent="Este navegador o el servidor no habilitó SharedArrayBuffer. Revisa los encabezados COOP/COEP de Vercel y usa un navegador compatible.";return}
+ window.EJS_player="#game";
+ window.EJS_core="3ds";
+ window.EJS_gameUrl=rom;
+ window.EJS_pathtodata="https://cdn.emulatorjs.org/stable/data/";
+ window.EJS_threads=true;
+ window.EJS_startOnLoaded=true;
+ window.EJS_color="#55e4ee";
+ window.EJS_language="es-ES";
+ const loader=document.createElement("script");
+ loader.src=window.EJS_pathtodata+"loader.js";
+ loader.crossOrigin="anonymous";
+ loader.onerror=()=>{boot.textContent="No se pudo cargar EmulatorJS desde su CDN. Comprueba la conexión y vuelve a intentarlo."};
+ loader.onload=()=>{boot.hidden=true};
+ document.body.appendChild(loader);
+})();
+</script></body></html>
