@@ -1,5 +1,35 @@
 [
-{"id":"sm64","title":"Super Mario 64","platform":"Nintendo 64","category":"Platformer","status":"available","emulator":"N64Wasm (NEXUS-SM64)","description":"Abre la experiencia web existente del proyecto NEXUS-SM64, sin duplicar su emulador.","image":"/assets/games/sm64-banner.svg","url":"/games/sm64/"},
-{"id":"luigis-mansion","title":"Luigi's Mansion","platform":"GameCube","category":"Adventure","status":"development","emulator":"Pendiente: núcleo compatible con GameCube","description":"Ficha de proyecto. Todavía no hay un emulador de GameCube integrado.","image":"/assets/games/luigis-mansion-banner.svg","url":"/games/luigis-mansion/"},
-{"id":"luigis-mansion-2","title":"Luigi's Mansion 2","platform":"Nintendo 3DS","category":"Adventure","status":"development","emulator":"Pendiente: emulador compatible con Nintendo 3DS","description":"Ficha de proyecto. La emulación 3DS en navegador requiere pruebas de compatibilidad y rendimiento.","image":"/assets/games/luigis-mansion-2-banner.svg","url":"/games/luigis-mansion-2/"}
+  {
+    "id": "sm64",
+    "title": "Super Mario 64",
+    "platform": "Nintendo 64",
+    "category": "Platformer",
+    "status": "available",
+    "emulator": "N64Wasm (NEXUS-SM64)",
+    "description": "Abre la experiencia web existente del proyecto NEXUS-SM64, sin duplicar su emulador.",
+    "image": "/assets/games/sm64.jpg",
+    "url": "/games/sm64/"
+  },
+  {
+    "id": "luigis-mansion",
+    "title": "Luigi's Mansion",
+    "platform": "GameCube",
+    "category": "Adventure",
+    "status": "development",
+    "emulator": "Pendiente: núcleo compatible con GameCube",
+    "description": "Ficha de proyecto. Todavía no hay un emulador de GameCube integrado.",
+    "image": "/assets/games/Luigi's_Mansion.webp",
+    "url": "/games/luigis-mansion/"
+  },
+  {
+    "id": "luigis-mansion-2",
+    "title": "Luigi's Mansion 2",
+    "platform": "Nintendo 3DS",
+    "category": "Adventure",
+    "status": "development",
+    "emulator": "Pendiente: emulador compatible con Nintendo 3DS",
+    "description": "Ficha de proyecto. La emulación 3DS en navegador requiere pruebas de compatibilidad y rendimiento.",
+    "image": "/assets/games/Luigi's_Mansion_2.webp",
+    "url": "/games/luigis-mansion-2/"
+  }
 ]
