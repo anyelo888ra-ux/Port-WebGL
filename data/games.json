@@ -1,0 +1,5 @@
+[
+{"id":"sm64","title":"Super Mario 64","platform":"Nintendo 64","category":"Platformer","status":"available","emulator":"N64Wasm (NEXUS-SM64)","description":"Abre la experiencia web existente del proyecto NEXUS-SM64, sin duplicar su emulador.","banner":"sm64","url":"/games/sm64/"},
+{"id":"luigis-mansion","title":"Luigi's Mansion","platform":"GameCube","category":"Adventure","status":"development","emulator":"Pendiente: núcleo compatible con GameCube","description":"Ficha de proyecto. Todavía no hay un emulador de GameCube integrado.","banner":"luigi","url":"/games/luigis-mansion/"},
+{"id":"luigis-mansion-2","title":"Luigi's Mansion 2","platform":"Nintendo 3DS","category":"Adventure","status":"development","emulator":"Pendiente: emulador compatible con Nintendo 3DS","description":"Ficha de proyecto. La emulación 3DS en navegador requiere pruebas de compatibilidad y rendimiento.","banner":"dark-moon","url":"/games/luigis-mansion-2/"}
+]
